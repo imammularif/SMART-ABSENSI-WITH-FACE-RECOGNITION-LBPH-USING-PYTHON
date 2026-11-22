@@ -40,7 +40,7 @@ The system captures facial data, trains a recognition model, and records attenda
 ## 🧠 System Workflow
 
 ```mermaid
-graph TD
+graph LR
     A[Input User Data: Name/ID] --> B[Capture Facial Dataset via Webcam]
     B --> C[Train Recognition Model using LBPH]
     C --> D[Detect & Recognize Faces in Real-Time]
