@@ -1,5 +1,9 @@
 # Smart Attendance System with Face Recognition (LBPH)
 
+<p align="center">
+  <img src="Source/face-detection-banner.png" width="100%" alt="Smart Attendance System - Face Recognition">
+</p>
+
 A Python-based attendance management system that uses computer vision and facial recognition to automate attendance recording through a webcam.
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
