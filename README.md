@@ -44,7 +44,7 @@ The project demonstrates the practical application of computer vision, facial re
 The application follows a sequence of facial data collection, model training, recognition, and attendance recording.
 
 ```mermaid
-graph TD
+graph LR
     A[Register User: Name / ID] --> B[Capture Facial Images]
     B --> C[Store Facial Dataset]
     C --> D[Train LBPH Recognition Model]
